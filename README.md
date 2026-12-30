@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./assets/github-banner.svg" width="100%" alt="Chandan Yadav Cybersecurity Banner">
+</p>
 <h1 align="center">Chandan Yadav</h1>
 <p align="center"><b>Cybersecurity student · Aspiring VAPT engineer</b><br>
 BSc (Hons) Software Engineering · PCPS College, Nepal · University of Bedfordshire partnership</p>

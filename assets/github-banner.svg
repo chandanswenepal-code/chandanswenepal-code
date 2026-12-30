@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+<rect width="1280" height="320" fill="#15191b"/>
+<rect x="30" y="25" width="1220" height="270" rx="20" fill="#07110f" stroke="#35d6a0" stroke-width="3"/>
+<circle cx="65" cy="55" r="10" fill="#ff626b"/>
+<circle cx="95" cy="55" r="10" fill="#ffc44d"/>
+<circle cx="125" cy="55" r="10" fill="#35d6a0"/>
+<text x="640" y="62" fill="#89999a" font-family="monospace" font-size="16" text-anchor="middle">chandan@kali: ~</text>
+<text x="75" y="125" fill="#35d6a0" font-family="monospace" font-size="27">$ whoami</text>
+<text x="75" y="175" fill="#e4eeee" font-family="monospace" font-size="30" font-weight="bold">Chandan Yadav | aspiring VAPT engineer</text>
+<text x="75" y="225" fill="#35d6a0" font-family="monospace" font-size="27">$ cat mission.txt</text>
+<text x="75" y="270" fill="#72c9e9" font-family="monospace" font-size="26">find &gt; verify &gt; mitigate &gt; retest &gt; document</text>
+</svg>
