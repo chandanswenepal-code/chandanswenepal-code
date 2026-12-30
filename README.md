@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/github-banner.svg" width="100%" alt="Chandan Yadav Cybersecurity Banner">
+  <img src="./assets/github-banner.gif" width="100%" alt="Chandan Yadav Animated Kali Terminal">
 </p>
 <h1 align="center">Chandan Yadav</h1>
 <p align="center"><b>Cybersecurity student · Aspiring VAPT engineer</b><br>
